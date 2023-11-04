@@ -1,0 +1,1 @@
+Here are some projects I have done individually or in my coursework. I primarily code in java here.
